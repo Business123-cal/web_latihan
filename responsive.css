@@ -1,0 +1,213 @@
+/* buat di atas ukuran 90% */
+
+
+@media (max-width: 1528px) {
+  .homepage {
+    background-color: rgba(229, 230, 231, 1);
+  }
+
+  .homepage .rectangle {
+  position: absolute;
+  top: 3565px;
+  left: 0;
+  width: 100%;
+  height: 840px;
+  z-index: 0;
+  }
+
+
+
+  /* BAGIAN PERTAMA */
+  .homepage .text-wrapper {
+    font-size: 73px;
+    width: 750px;
+  }
+
+
+
+  /* KOTAK HITAM */
+  .rectangle-7 {
+    max-width: 1200px;
+    padding: 30px;
+  }
+
+
+
+  /* HALM ATAS FOOTER */
+  .cta-section {
+    max-width: 1000px;
+  }
+
+  .cta-left h1 {
+    font-size: 75px;
+  }
+
+  .img-small {
+    width: 300px;
+    height: 200px;
+    bottom: -93px;
+    right: -190px;
+  }
+
+  .img-main {
+    width: 380px;
+    height: 260px;
+  }
+
+  .box-outline {
+    top: -20px;
+    right: -150px;
+    width: 270px;
+    height: 200px;
+  }
+
+  .box-outline-3 {
+    top: 235px;
+    right: 30px;
+    width: 300px;
+    height: 60px;
+  }
+
+  .box-outline-2 {
+    top: 140px;
+    right: -70px;
+    width: 200px;
+    height: 140px;
+  }
+
+
+
+  /* OUR WORKS */
+  .homepage .phone-section {
+    height: 500px;
+  }
+
+  .homepage .rectangle-11 {
+    position: absolute;
+    top: 0;
+    left: calc(50.00% - 546px);
+    width: 91%;
+    height: 120px;
+  }
+
+  .homepage .text-wrapper-24 {
+    font-size: 70px;
+  }
+
+
+
+  /* KOTAK WHY AKHENSI */
+  .rectangle-9 {
+    width: 90%;
+    max-width: 1100px;
+    padding: 40px 40px;
+    gap: 25px; 
+  }
+
+  .text-wrapper-2o {
+  font-family: "HelveticaforTarget", sans-serif;
+  color: rgba(229, 230, 231, 1);
+  font-size: 68px;
+  line-height: 1.2;
+  text-align: left;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.text-wrapper-2 {
+  font-family: "HelveticaforTarget", sans-serif;
+  color: rgba(172, 180, 79, 1);
+  font-size: 68px;
+  line-height: 1.2;
+  text-align: left;
+  letter-spacing: 0;
+  white-space: nowrap;
+  margin-right: -10px;
+}
+
+  .text-wrapper-2k,
+.text-wrapper-2k {
+  width: 86px;
+  margin-top: 50px;
+  font-family: "HelveticaforTarget", sans-serif;
+  font-weight: 500;
+  color: rgba(172, 180, 79, 1);
+  letter-spacing: 0;
+  line-height: 23px;
+  white-space: nowrap;
+  margin-left: -3px; 
+  font-size: 20px;
+  text-align: left; 
+  margin: 0;
+}
+
+.p, .text-wrapper-23 {
+  font-family: "Helvetica", sans-serif;
+  font-weight: 0;
+  color: rgba(229, 230, 231, 1);
+  font-size: 10px;
+  text-align: justify;
+  letter-spacing: 0;
+  line-height: 23px;
+  width: 380px;
+  margin-top: -10px;
+  }
+
+  .divider {
+    height: 350px;
+    margin: 0 25px;
+  }
+
+  .p,
+  .text-wrapper-23 {
+    font-size: 15px;
+  }
+
+
+
+  /* HOW THE LAB WORKS */
+  .homepage .text-wrapper-25 {
+    margin: 130px auto 40px;
+    width: 90%;
+    max-width: 1500px;
+    text-align: center;
+    font-size: 75px;
+    white-space: normal;
+  }
+
+  .homepage .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 90%;
+    max-width: 1300px;
+    margin: 40px auto;
+  }
+
+  .homepage .group-wrapper {
+    flex: 1 1 480px;
+    max-width: 505px;
+  }
+
+  .homepage .container-wrapper {
+    width: 100%;
+    display: flex;
+  }
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
